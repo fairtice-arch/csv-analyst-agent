@@ -16,6 +16,7 @@ dependencies = [
     "env",
     "pydantic>=2.14.1",
     "mistralai>=3.6.0",
+    "pandas>=2.2",
 ]
 
 [dependency-groups]
